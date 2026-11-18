@@ -19,7 +19,6 @@
         </div>
     
         <div class="hidden md:flex flex-none items-center justify-center gap-8">
-            <a href="#home" class="text-lg font-sans font-bold text-white hover:text-[#922b05] hover:underline focus:text-[#922b05] focus:underline underline-offset-[6px] decoration-2 transition-all">Home</a>
             <a href="#featured" class="text-lg font-sans font-bold text-white hover:text-[#922b05] hover:underline focus:text-[#922b05] focus:underline underline-offset-[6px] decoration-2 transition-all">Featured</a>
             <a href="#about" class="text-lg font-sans font-bold text-white hover:text-[#922b05] hover:underline focus:text-[#922b05] focus:underline underline-offset-[6px] decoration-2 transition-all">About</a>
             <a href="#team" class="text-lg font-sans font-bold text-white hover:text-[#922b05] hover:underline focus:text-[#922b05] focus:underline underline-offset-[6px] decoration-2 transition-all">Team</a>
@@ -30,6 +29,30 @@
             <button onclick="toggleModal('signUpModal')" class="btn-primary">Sign Up</button>
         </div>
     </nav>
+
+    <!-- Download VR App QR Modal -->
+    <div id="downloadAppModal" class="fixed inset-0 z-50 hidden flex items-center justify-center bg-black/50 backdrop-blur-sm p-4">
+        <div class="bg-white w-full max-w-sm rounded-2xl shadow-2xl overflow-hidden relative animate-in p-8 text-center">
+            <button type="button" onclick="toggleModal('downloadAppModal')" class="absolute right-4 top-4 text-slate-400 hover:text-slate-600 transition-colors" aria-label="Close QR Modal">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+
+            <h2 class="text-xl font-bold text-slate-900 mb-2">Scan QR to Download VR App</h2>
+            <p class="text-sm font-sans text-slate-500 mb-6">Use your Android device camera to download the VBaT VR application.</p>
+
+            <div class="flex items-center justify-center p-4 bg-[#f9f6f2] border border-slate-200 rounded-2xl mx-auto w-fit">
+                <!-- Replace 'images/vbat-qr.png' with your actual QR code image path -->
+                <img 
+                    src="{{ asset('images/battle-of-batangas-vr-qr.png') }}" 
+                    alt="QR Code to Download VBaT VR App" 
+                    class="w-52 h-52 object-contain rounded-lg"
+                >
+            </div>
+        </div>
+    </div>
 
     <!-- Login Modal -->
     <div id="loginModal" class="fixed inset-0 z-50 {{ ($errors->has('email') && !old('name') && !$errors->has('password_confirmation')) || session('status') ? '' : 'hidden' }} flex items-center justify-center bg-black/50 backdrop-blur-sm p-4">
@@ -262,10 +285,19 @@
             </h1>
 
             <p class="hero-description">
-                Step into significant moments of Batangas heritage. Learn through 
-                immersive VR experiences, interactive timelines, and engaging quizzes. 
-                Transform the way history is taught and learned.
+                Download VBAT Virtual Reality App to experience Batangas History and Culture.
             </p>
+
+            <div class="mt-6 flex justify-center">
+                <button type="button" onclick="toggleModal('downloadAppModal')" class="btn-download-app">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                        <polyline points="7 10 12 15 17 10"></polyline>
+                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                    </svg>
+                    <span>Download App</span>
+                </button>
+            </div>
         </div>
     </section>
 

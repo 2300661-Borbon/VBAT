@@ -32,6 +32,11 @@
     @apply hover:bg-[#98623c];
   }
 
+  .btn-download-app {
+    @apply inline-flex items-center justify-center gap-2 px-5 py-2.5 text-sm font-sans font-semibold text-white bg-[#922B05] rounded-lg shadow-md transition-all cursor-pointer;
+    @apply hover:bg-[#c04000] hover:shadow-lg active:scale-95;
+  }
+
   /* Hero Section */
   .hero-bg-container {
     @apply relative min-h-screen flex flex-col items-center justify-center text-center px-6 py-24 overflow-hidden;
@@ -52,14 +57,14 @@
   /* The Tan Custom Box */
   .hero-overlay-box {
     background-color: #c1b5a9bf;
-    @apply relative z-10 p-8 md:p-10 rounded-3xl shadow-xl max-w-4xl mx-auto border border-white/20;
+    @apply relative z-10 px-8 py-10 md:px-14 md:py-12 rounded-3xl shadow-xl max-w-4xl mx-auto border border-white/20 backdrop-blur-[2px];
   }
 
   .hero-title {
     --main-title-color: #000000;
     --highlight-color: #000000;
 
-    @apply max-w-4xl font-[800] tracking-tight mt-4 leading-[1.2] text-2xl;
+    @apply max-w-4xl font-[800] tracking-tight mt-2 leading-[1.2] text-2xl;
     @apply md:text-4xl lg:text-5xl;
     
     color: var(--main-title-color);
@@ -70,10 +75,9 @@
   }
 
   .hero-description {
-    color: #3b2b23;
-    font-family:sans;
-    @apply mt-6 text-base max-w-2xl mx-auto leading-relaxed;
-    @apply md:text-lg;
+    color: #2d241e;
+    font-family: 'Inter', sans-serif;
+    @apply mt-6 text-sm md:text-base max-w-xl mx-auto leading-relaxed font-medium;
   }
 
   /* Video Sections */
