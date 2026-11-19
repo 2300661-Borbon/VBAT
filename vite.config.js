@@ -6,8 +6,10 @@ export default defineConfig({
     plugins: [
         laravel({
             input: [
-                'resources/css/landing_page.css', 
-                'resources/css/student_dashboard.css', // ADD THIS LINE
+                'resources/css/landing_page.css',
+                'resources/css/user_dashboard.css',
+                'resources/css/admin_app.css',
+                'resources/css/auth_callback.css',
                 'resources/js/app.js'
             ],
             refresh: true,
