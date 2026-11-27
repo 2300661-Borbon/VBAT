@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>VBaT</title>
-    <link rel="icon" type="image/png" href="{{ asset('images/VBAT LOGOO.png') }}">
+    <link rel="icon" type="image/png" href="{{ asset('images/VBAT-LOGOO.png') }}?v=2">
     @vite(['resources/css/landing_page.css', 'resources/js/app.js'])
     <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&family=Faustina:ital,wght@0,300..800;1,300..800&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
     
@@ -15,7 +15,7 @@
 
     <nav class="absolute top-0 z-50 bg-transparent w-full px-6 md:px-10 h-24 flex items-center justify-between">
         <div class="flex flex-1 items-center justify-start gap-3">
-            <img src="{{ asset('images/VBAT LOGOO.png') }}" alt="VBaT Logo" class="h-40 w-40 object-contain -translate-x-6 translate-y-3">
+            <img src="{{ asset('images/VBAT-LOGOO.png') }}" alt="VBaT Logo" class="h-40 w-40 object-contain -translate-x-6 translate-y-3">
             <div class="text-lg font-extrabold text-white tracking-tight font-title"></div>
         </div>
     
