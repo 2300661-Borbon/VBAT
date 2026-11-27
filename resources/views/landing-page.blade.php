@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>VBaT</title>
+    <link rel="icon" type="image/png" href="{{ asset('images/VBAT LOGOO.png') }}">
     @vite(['resources/css/landing_page.css', 'resources/js/app.js'])
     <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&family=Faustina:ital,wght@0,300..800;1,300..800&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
     
