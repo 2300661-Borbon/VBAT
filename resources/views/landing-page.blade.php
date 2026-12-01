@@ -46,7 +46,7 @@
 
             <div class="flex items-center justify-center p-4 bg-[#f9f6f2] border border-slate-200 rounded-2xl mx-auto w-fit">
                 <img 
-                    src="{{ asset('images/battle-of-batangas-vr-qr.png') }}" 
+                    src="{{ asset('images/vbat-qr.png') }}" 
                     alt="QR Code to Download VBaT VR App" 
                     class="w-52 h-52 object-contain rounded-lg"
                 >
