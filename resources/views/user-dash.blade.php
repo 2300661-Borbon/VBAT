@@ -35,7 +35,7 @@
                 </a>
                 <hr class="border-[#c4b5a0] mx-2 my-1">
                 <a href="#tutorial" class="nav-link-secondary">
-                    <span class="material-symbols-outlined text-[24px]">play_lesson</span>
+                    <span class="material-symbols-outlined text-[24px]">play_circle</span>
                     <span>Tutorial</span>
                 </a>
                 <hr class="border-[#c4b5a0] mx-2 my-1">
