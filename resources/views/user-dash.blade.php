@@ -6,7 +6,7 @@
     <title>VBaT User Dashboard</title>
     
     <!-- GOOGLE MATERIAL ICONS STYLESHEET -->
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=head_mounted_device,quiz,timeline" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=head_mounted_device,quiz,timeline,play_lesson" />
 
     @vite(['resources/css/landing_page.css', 'resources/css/user_dashboard.css', 'resources/js/app.js'])
     <script defer src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js"></script>
@@ -35,7 +35,7 @@
                 </a>
                 <hr class="border-[#c4b5a0] mx-2 my-1">
                 <a href="#tutorial" class="nav-link-secondary">
-                    <span class="material-symbols-outlined text-[24px]">play_circle</span>
+                    <span class="material-symbols-outlined text-[24px]">play_lesson</span>
                     <span>Tutorial</span>
                 </a>
                 <hr class="border-[#c4b5a0] mx-2 my-1">
