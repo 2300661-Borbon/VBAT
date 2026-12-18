@@ -46,7 +46,7 @@
 
             <div class="flex items-center justify-center p-4 bg-[#f9f6f2] border border-slate-200 rounded-2xl mx-auto w-fit">
                 <img 
-                    src="{{ asset('images/vbat-qr.png') }}" 
+                    src="{{ asset('images/vbat-qr2.png') }}" 
                     alt="QR Code to Download VBaT VR App" 
                     class="w-52 h-52 object-contain rounded-lg"
                 >
@@ -402,7 +402,7 @@
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
                 <div class="flex flex-col w-full max-w-[220px] mx-auto">
                     <div class="member-photo-placeholder !py-3 !px-2 flex items-center justify-center rounded-2xl">
-                        <img src="{{ asset('images/leader.jpg') }}" alt="Manuel Antonio Borbon" class="w-[80%] max-w-[160px] aspect-[4/5] object-cover rounded-xl shadow-md">
+                        <img src="{{ asset('images/leader1.jpeg') }}" alt="Manuel Antonio Borbon" class="w-[80%] max-w-[160px] aspect-[4/5] object-cover rounded-xl shadow-md">
                     </div>
                     <h4 class="text-m font-bold text-slate-900 mt-2">Manuel Antonio Borbon</h4>
                     <p class="text-slate-500 font-sans text-xs">Project Lead</p>
