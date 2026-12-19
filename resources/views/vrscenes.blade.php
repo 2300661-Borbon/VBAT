@@ -89,7 +89,7 @@
                                 <h2 class="text-lg font-bold uppercase tracking-wider text-[#48352b]">
                                     {{ $scene['title'] }}
                                 </h2>
-                                <p class="text-sm mt-1 text-[#2b1f19]">{{ $scene['desc'] }}</p>
+                                <p class="text-sm mt-1 text-[#2b1f19] text-justify">{{ $scene['desc'] }}</p>
                             </div>
                         </article>
                     @endforeach
