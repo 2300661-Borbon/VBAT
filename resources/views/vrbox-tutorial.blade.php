@@ -67,7 +67,7 @@
             <section class="px-6 py-10 flex flex-col items-center">
                 <p class="text-center max-w-2xl mb-6 text-[#48352b]">
                     Follow this video to build your own VR box so you can experience the VBaT scenes.
-                    Click the video to watch it fullscreen with sound.
+                    Click the video to watch it fullscreen with sound. Credits to Creative fest for the tutorial video.
                 </p>
 
                 <div class="w-full max-w-4xl rounded-xl overflow-hidden shadow-xl border-4 border-[#48352b] bg-black">
