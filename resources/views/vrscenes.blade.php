@@ -70,16 +70,17 @@
 
                     @php
                         $scenes = [
-                            ['title' => 'Ang Trinsera (The Trench)', 'desc' => 'Description of scene 1.', 'src' => asset('images/ang-trinsera.mp4')],
-                            ['title' => 'Ang Tambangan (The Ambush)', 'desc' => 'Description of scene 2.', 'src' => asset('images/ang-tambangan.mp4')],
-                            ['title' => 'Sublian in Batangas', 'desc' => 'Description of scene 3.', 'src' => asset('images/sublian.mp4')],
+                            ['title' => 'Ang Trinsera (The Trench)', 'desc' => 'This VR scene recreates the early stage of General Miguel Malvar's resistance against American forces in Batangas during the Philippine-American War in January 1900. Players experience the challenges faced by Filipino soldiers as they attempt to defend their trench using bolt-action rifles against the advancing American troops. Through interactive rifle loading and shooting, players experience the difficulties of conventional warfare against a more powerful enemy. The scene also features nearby artillery explosions, weapon malfunctions, and intense battlefield sounds to create a sense of fear and pressure. It concludes with an officer ordering the soldiers to retreat, allowing players to experience the difficult transition from conventional fighting to survival in the jungle.', 'src' => asset('images/ang-trinsera.mp4')],
+                            ['title' => 'Ang Tambangan (The Ambush)', 'desc' => 'This VR scene showcases General Miguel Malvar's shift to guerrilla warfare after the Filipino forces experienced defeat in conventional battles. Players take the role of Filipino guerrilla fighters assigned to a small ambush team hidden within the dense jungles of Batangas. They must first use wire cutters to sabotage American communication lines before preparing an ambush along a dirt road. Through interactive actions, players pull a rope to drop a bamboo barricade, launch a surprise attack, and quickly escape through the surrounding forest. This scene highlights the strategic use of surprise, sabotage, mobility, and knowledge of the environment in the Filipino resistance against American forces.', 'src' => asset('images/ang-tambangan.mp4')],
+                            ['title' => 'Sublian in Batangas', 'desc' => 'The Sublian in Batangas VR experience allows users to explore and appreciate one of the province's traditional cultural performances through a virtual reality environment. As shown in the VR scene, users are transported to a virtual outdoor performance area where traditional dancers perform the Sublian in front of an audience. The environment features virtual representations of dancers wearing traditional Filipino clothing, a stage, and a large screen displaying an actual Sublian performance. Through the VR headset, users can experience the cultural presentation from an immersive, audience-like perspective. This project aims to promote awareness and appreciation of Batangas' cultural heritage by introducing its traditional dances and performances through modern virtual reality technology.', 'src' => asset('images/sublian.mp4')],
                         ];
                     @endphp
 
                     @foreach ($scenes as $scene)
                         <article class="bg-[#fffaf0] border border-[#c4b5a0] rounded-lg shadow-md overflow-hidden">
                             <div class="aspect-video bg-black">
-                                <video class="w-full h-full" controls preload="metadata">
+                                <video class="vr-video w-full h-full cursor-pointer"
+                                       autoplay muted loop playsinline preload="auto">
                                     <source src="{{ $scene['src'] }}" type="video/mp4">
                                     Your browser does not support the video tag.
                                 </video>
@@ -97,5 +98,49 @@
             </section>
         </main>
     </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const videos = document.querySelectorAll('.vr-video');
+
+            // Keep all videos playing silently
+            videos.forEach(v => {
+                v.muted = true;
+                v.play().catch(() => {});
+            });
+
+            // Click: unmute + fullscreen (click again to exit)
+            videos.forEach(video => {
+                video.addEventListener('click', () => {
+                    if (document.fullscreenElement === video ||
+                        document.webkitFullscreenElement === video) {
+                        (document.exitFullscreen || document.webkitExitFullscreen).call(document);
+                        return;
+                    }
+
+                    video.muted = false;
+                    video.volume = 1;
+                    video.play().catch(() => {});
+
+                    const enterFs = video.requestFullscreen
+                        || video.webkitRequestFullscreen
+                        || video.webkitEnterFullscreen; // iOS Safari
+                    if (enterFs) enterFs.call(video);
+                });
+            });
+
+            // On leaving fullscreen: mute again and keep playing
+            const onFsChange = () => {
+                if (!document.fullscreenElement && !document.webkitFullscreenElement) {
+                    videos.forEach(v => {
+                        v.muted = true;
+                        v.play().catch(() => {});
+                    });
+                }
+            };
+            document.addEventListener('fullscreenchange', onFsChange);
+            document.addEventListener('webkitfullscreenchange', onFsChange);
+        });
+    </script>
 </body>
 </html>
