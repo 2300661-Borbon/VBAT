@@ -43,6 +43,11 @@ Route::middleware(['auth:web'])->group(function () {
     // User Dashboard
     Route::get('/dashboard/user', [QuizController::class, 'userDashboard'])->name('user.dashboard');
 
+    // VR Scenes Page (3 videos in one column)
+    Route::get('/vr-scenes', function () {
+        return view('vrscenes');
+    })->name('vrscenes');
+
     // Virtual Reality Route
     Route::get('/vr/{scene}', [VrController::class, 'show'])->name('vr.show');
 

@@ -29,7 +29,7 @@
                     <span>Quiz</span>
                 </a>
                 <hr class="border-[#c4b5a0] mx-2 my-1">
-                <a href="#vr-scenes" class="nav-link-secondary">
+                <a href="{{ route('vrscenes') }}" class="nav-link-secondary">
                     <span class="material-symbols-outlined text-[24px]">head_mounted_device</span>
                     <span>VR Scenes</span>
                 </a>
