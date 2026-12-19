@@ -70,9 +70,9 @@
 
                     @php
                         $scenes = [
-                            ['title' => 'Ang Trinsera (The Trench)', 'desc' => 'Description of scene 1.', 'src' => asset('videos/ang-trinsera.mp4')],
-                            ['title' => 'Ang Tambangan (The Ambush)', 'desc' => 'Description of scene 2.', 'src' => asset('videos/ang-tambangan.mp4')],
-                            ['title' => 'Sublian in Batangas', 'desc' => 'Description of scene 3.', 'src' => asset('videos/sublian.mp4')],
+                            ['title' => 'Ang Trinsera (The Trench)', 'desc' => 'Description of scene 1.', 'src' => asset('images/ang-trinsera.mp4')],
+                            ['title' => 'Ang Tambangan (The Ambush)', 'desc' => 'Description of scene 2.', 'src' => asset('images/ang-tambangan.mp4')],
+                            ['title' => 'Sublian in Batangas', 'desc' => 'Description of scene 3.', 'src' => asset('images/sublian.mp4')],
                         ];
                     @endphp
 
