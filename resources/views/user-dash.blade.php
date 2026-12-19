@@ -34,7 +34,7 @@
                     <span>VR Scenes</span>
                 </a>
                 <hr class="border-[#c4b5a0] mx-2 my-1">
-                <a href="#tutorial" class="nav-link-secondary">
+                <a href="{{ route('vrbox-tutorial') }}" class="nav-link-secondary">
                     <span class="material-symbols-outlined text-[24px]">play_lesson</span>
                     <span>Tutorial</span>
                 </a>

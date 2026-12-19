@@ -34,7 +34,7 @@
                     <span>VR Scenes</span>
                 </a>
                 <hr class="border-[#c4b5a0] mx-2 my-1">
-                <a href="{{ route('user.dashboard') }}#tutorial" class="nav-link-secondary">
+                <a href="{{ route('vrbox-tutorial') }}" class="nav-link-secondary">
                     <span class="material-symbols-outlined text-[24px]">play_lesson</span>
                     <span>Tutorial</span>
                 </a>
@@ -60,7 +60,7 @@
             <!-- BANNER TITLE -->
             <div class="bg-[#3b2b23] text-center py-3 border-b border-[#2b1f19]">
                 <h1 class="text-xl md:text-2xl tracking-widest text-[#ebdcd0] uppercase font-bold">
-                    VR SCENES
+                    BATANGAS HISTORY & CULTURE VR SCENES
                 </h1>
             </div>
 

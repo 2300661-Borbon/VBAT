@@ -48,6 +48,11 @@ Route::middleware(['auth:web'])->group(function () {
         return view('vrscenes');
     })->name('vrscenes');
 
+    // VR Box Tutorial Page
+    Route::get('/vrbox-tutorial', function () {
+    return view('vrbox-tutorial');
+    })->name('vrbox-tutorial');
+
     // Virtual Reality Route
     Route::get('/vr/{scene}', [VrController::class, 'show'])->name('vr.show');
 
